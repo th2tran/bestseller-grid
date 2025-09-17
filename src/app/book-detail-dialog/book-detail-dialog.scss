@@ -1,0 +1,14 @@
+at-dialog-content {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+mat-dialog-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+
+  button {
+    min-width: 80px;
+  }
+}

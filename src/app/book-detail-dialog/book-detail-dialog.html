@@ -1,0 +1,11 @@
+<h2 mat-dialog-title>{{ currentBook.title }}</h2>
+<mat-dialog-content>
+  <p><strong>Author:</strong> {{ currentBook.author }}</p>
+  <p><strong>Published:</strong> {{ currentBook.date }}</p>
+  <p>{{ currentBook.description }}</p>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-stroked-button (click)="prev()">Prev</button>
+  <button mat-stroked-button (click)="next()">Next</button>
+  <button mat-raised-button color="primary" (click)="close()">Close</button>
+</mat-dialog-actions>

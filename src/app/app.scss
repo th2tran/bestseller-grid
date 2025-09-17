@@ -1,0 +1,22 @@
+dialog {
+  max-width: 520px;
+}
+tr.highlighted {
+  background-color: #d0eaff;  // light blue highlight
+}
+/* Limit the width of the index column */
+.mat-column-index {
+  width: 50px;
+  max-width: 50px;
+  min-width: 50px;
+  text-align: center; /* optional: center the numbers */
+}
+/* Limit the width of the select (checkbox) column */
+.mat-column-select {
+  width: 50px;
+  max-width: 50px;
+  min-width: 50px;
+  text-align: center; /* optional: center the checkbox */
+  padding-left: 0;    /* optional: reduce extra padding for Material checkbox */
+  padding-right: 0;
+}
